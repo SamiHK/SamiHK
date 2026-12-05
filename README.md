@@ -10,5 +10,8 @@ I'm also big on using lean principles and agile methodologies to foster a cultur
 I have cultivated a strong foundation in AI and technology leadership.
 
 My professional journey reflects a commitment to building transformative systems, including VR social platforms and AI-driven content moderation tools, while driving impactful outcomes in collaboration with cross-functional teams.
+
+
+
 ```
 
