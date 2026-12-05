@@ -1,6 +1,6 @@
 # I'm Sami Haroon 👋
 
-## CTO | Software Engineer | AI Advisor
+## Software Engineer | Builder | Technologist
 
 ```
 I'm Sami Haroon, a passionate technologist with 9 years of experience building cutting-edge AI and computer vision products.
